@@ -1,0 +1,52 @@
+﻿ÇINAR v1.1.0
+SON KULLANICI LİSANS SÖZLEŞMESİ
+Metin sürümü 1.0 • 1 Ocak 2027
+
+Lisans veren ve geliştirici: Süleyman Yoksulabakan
+Resmî dağıtım: https://github.com/norelyy/cinar/releases
+
+KISA ÖZET
+Çınar v1.1.0'ı kendi cihazlarınızda, derslerde, kurum içinde ve ücretli çeviri işlerinizde ücretsiz kullanabilirsiniz. Çalışmalarınız üzerinde geliştirici hak talep etmez. Başkalarına resmî indirme bağlantısını verin. Yazılımın kendisini kamuya yeniden dağıtmak, satmak veya başka bir ürünün parçası yapmak için aşağıdaki istisnalar dışında izin gerekir.
+
+1. Kapsam ve kabul
+Bu sözleşme, Çınar v1.1.0'ın çalıştırılabilir dağıtımındaki geliştiriciye ait bileşenlerin kullanımını düzenler. Kurulumdan önce metni inceleyin. Kabul ediyorsanız kurulumda ilgili seçeneği işaretleyin. Kabul etmiyorsanız kurulumu iptal edin. Kurum adına kabul eden kişi buna yetkili olmalıdır. Sessiz kurulumdan önce kurum yetkilisi metni inceleyip kabul etmeli ve kullanıcılara erişilebilir kılmalıdır.
+
+2. Ücretsiz kullanım izni
+Geliştirici, bu sürüm için dünya çapında, süre sınırı olmayan, münhasır olmayan, bedelsiz, devredilemez ve alt lisans verilemez bir kullanım izni verir. İzin, aşağıda belirtilen işlemleri kapsar.
+• Kurulum ve çoğaltma: Yazılımı sahip olduğunuz veya yönettiğiniz bilgisayarlara kurabilir, kullanım için gereken kopyaları ve yedekleri oluşturabilirsiniz. Bir kurum, değiştirilmemiş kurulum dosyasını kendi yönetimindeki cihazlara kurmak üzere kurum içinde saklayıp çoğaltabilir. Bu izin üniversite laboratuvarlarını da kapsar.
+• Çalıştırma: Yazılımı kişisel, eğitim, araştırma ve mesleki amaçlarla kullanabilirsiniz. Öğrenciler, öğretim elemanları, çalışanlar ve profesyonel çevirmenler bu kapsamdadır. Çeviri hizmetiniz için ücret alabilirsiniz.
+• Tanıtım ve öğretim: Uygulamayı derslerde ve sunumlarda gösterebilir, gizli içeriği ve üçüncü kişi haklarını koruyarak ekran görüntülerini eğitim, inceleme veya akademik çalışmalarda kullanabilirsiniz. Resmî indirme bağlantısını paylaşabilirsiniz.
+
+Hesap, abonelik, aktivasyon veya bağış gerekmez. Gelecek sürümler farklı koşullarla sunulabilir. Bu durum v1.1.0 için geçerli kullanımınıza sonradan ücret getirmez.
+
+3. Belgeler ve çeviriler
+Kaynak belgeler, çeviriler, bellekler, terimceler, notlar ve çıktılar üzerindeki mevcut haklar ilgili hak sahiplerinde kalır. Geliştirici bu sözleşmeyle bunlar üzerinde hak edinmez. Çıktılarınızı teslim etmek veya ticari olarak kullanmak için geliştiriciden izin almanız gerekmez. Müşteri, yazar ve diğer hak sahiplerine karşı yükümlülükleriniz devam eder.
+
+4. Hakların saklı tutulması ve sınırlar
+Yazılım satılmaz, kullanımınıza lisanslanır. Kullanım izni, kaynak kodun teslimini veya fikrî mülkiyet haklarının devrini içermez. 2 ve 5. maddelerdeki izinler ve kanundan doğan haklar saklı kalmak üzere, geliştiricinin önceden yazılı izni olmadan aşağıdakileri yapamazsınız.
+• Yazılımı veya korunan bileşenlerini çoğaltmak, üçüncü kişilere dağıtmak, internette yeniden yayımlamak, satmak, kiralamak ya da alt lisanslamak.
+• Yazılımı değiştirmek, uyarlamak, değişiklik yapılmış sürümünü dağıtmak, korunan kodu veya özgün arayüz varlıklarını başka bir ürüne katmak.
+• Kaynak kod elde etmek amacıyla tersine mühendislik, tersine derleme veya tersine çevirme yapmak.
+• Hak sahipliği bildirimlerini kaldırmak, yazılımı kendi ürününüz gibi sunmak ya da geliştiricinin onayını taşıdığı izlenimi veren bir sürüm yayımlamak.
+
+5. Yasal istisnalar, önceki sürümler ve diğer bileşenler
+Bu sözleşme, uygulanacak hukukun sözleşmeyle sınırlanmasına izin vermediği hakları kısıtlamaz. 5846 sayılı Kanun'un 38. maddesi kapsamında, kanuni koşulları dahilinde yükleme, çalıştırma, hata düzeltme, yedekleme, gözlemleme, inceleme, sınama ve bağımsız bir programla birlikte işlerlik için gerekli işlemler bu kapsamdadır. Hukuken korunmayan fikir ve ilkeler üzerinde bu metinle münhasır hak kurulmaz.
+
+v1.0.0–v1.0.3 kapsamında MIT lisansıyla sunulmuş materyaller üzerindeki MIT hakları ve yükümlülükleri devam eder. Üçüncü taraf bileşenler kendi lisanslarına tabidir. Bir çelişki halinde ilgili bileşen için onun lisansı geçerlidir. Lisans ve bildirimler THIRD-PARTY-NOTICES.txt dosyasında yer alır.
+
+6. Gizlilik ve bağlantılar
+Temel çeviri işlemleri yerel olarak yürütülür. Güncelleme denetimi ve dış bağlantılar hakkında bilgi için PRIVACY.md dosyasına bakın. Destek talebinde bulunurken gizli belgeleri veya kişisel verileri herkese açık alanlara yüklemeyin.
+
+7. Çıktıların kontrolü, destek ve sorumluluk
+Önemli dosyaları yedekleyin. Teslimden önce çevirileri, etiketleri ve belge biçimini kontrol edin. Yazılım mevcut haliyle sunulur. Kanunun izin verdiği ölçüde her dosyada kusursuz sonuç, kesintisiz çalışma, belirli bir amaca uygunluk, sürekli destek veya gelecekte güncelleme taahhüt edilmez. Kasıt veya ağır kusurdan doğan sorumluluk, uygulanabildiği ölçüde tüketici hakları ve kanunen sınırlandırılamayan diğer hak ve sorumluluklar saklıdır.
+
+8. Kullanımın sona ermesi
+Yazılımı kaldırarak kullanımı istediğiniz zaman sonlandırabilirsiniz. Esaslı ihlalin yazılı bildirimden itibaren 30 gün içinde giderilmemesi halinde geliştirici bu kullanım iznini yazılı olarak sona erdirebilir. Bu durumda yazılımı kullanmayı bırakın ve kanunen saklanabilecek kopyalar dışında kendi denetiminizdeki lisans kapsamındaki kopyaları kaldırın. Projelerinizi, çevirilerinizi veya diğer kullanıcı verilerinizi silmeniz gerekmez. Önceki MIT hakları ve üçüncü taraf lisansları etkilenmez.
+
+9. Uygulanacak hukuk ve iletişim
+Bu sözleşmeye, yararlandığınız emredici korumalar saklı kalmak üzere Türk hukuku uygulanır. Yetkili mahkeme ve başvuru mercileri ilgili mevzuata göre belirlenir. Bir hükmün geçersizliği, kalan hükümler bağımsız uygulanabildiği ölçüde bunları etkilemez. Türkçe ve İngilizce metinler arasındaki farklılıklarda kanunun izin verdiği ölçüde Türkçe metin esas alınır.
+
+Genel lisans soruları ve izin talepleri: https://github.com/norelyy/cinar/issues
+Bir talep oluşturmak tek başına izin verildiği anlamına gelmez.
+
+© 2026–2027 Süleyman Yoksulabakan. Tüm hakları saklıdır.

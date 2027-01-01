@@ -1,0 +1,52 @@
+﻿ÇINAR v1.1.0
+END-USER LICENSE AGREEMENT
+Text version 1.0 • 1 January 2027
+
+Licensor and developer: Süleyman Yoksulabakan
+Official distribution: https://github.com/norelyy/cinar/releases
+
+SUMMARY
+You may use Çınar v1.1.0 free of charge on your devices, in class, within your organization and for paid translation work. The developer claims no rights in your work. Share the official download link with others. Subject to the exceptions below, you need permission to redistribute the software publicly, sell it or incorporate it into another product.
+
+1. Scope and acceptance
+This agreement governs use of the developer's own components in the executable distribution of Çınar v1.1.0. Read it before installing. If you agree, select the acceptance option in the installer. Otherwise, cancel installation. Anyone accepting on behalf of an organization must have authority to do so. Before a silent installation, an authorized representative must review and accept these terms and make them accessible to users.
+
+2. Free license
+The developer grants a worldwide, perpetual, non-exclusive, royalty-free, non-transferable and non-sublicensable license for this version. It covers the following activities.
+• Installation and reproduction. You may install the software on computers you own or manage and make the copies and backups necessary for use. An organization may store and reproduce the unmodified installer internally for installation on devices it manages. This includes university computer labs.
+• Operation. You may use the software for personal, educational, research and professional purposes. This includes students, instructors, employees and professional translators. You may charge for your translation services.
+• Demonstration and teaching. You may demonstrate the application in classes and presentations and use screenshots for teaching, reviews or academic work while respecting confidentiality and third-party rights. You may share the official download link.
+
+No account, subscription, activation or donation is required. Future versions may have different terms. This will not impose a fee on your licensed use of v1.1.0.
+
+3. Documents and translations
+Existing rights in source documents, translations, translation memories, glossaries, notes and output remain with their respective holders. The developer acquires no rights in them under this agreement. You need no permission from the developer to deliver or commercially use your output. Your obligations to clients, authors and other rights holders remain in effect.
+
+4. Reserved rights and restrictions
+The software is licensed to you. No sale, transfer of intellectual property or supply of source code is included. Subject to Sections 2 and 5 and your statutory rights, you may not do the following without the developer's prior written permission.
+• Reproduce the software or its protected components, distribute them to third parties, republish them online, sell, rent or sublicense them.
+• Modify or adapt the software, distribute modified versions, or incorporate protected code or original interface assets into another product.
+• Reverse engineer, decompile or disassemble the software to obtain source code.
+• Remove ownership notices, present the software as your own product or release a version that misleadingly implies the developer's endorsement.
+
+5. Statutory exceptions, previous versions and other components
+This agreement does not limit rights that applicable law makes non-waivable. Under Article 38 of Turkish Law No. 5846 these include, subject to statutory conditions, loading, running, correcting errors, making backups, observing, studying, testing and performing acts necessary for interoperability with an independently created program. No exclusive rights in legally unprotected ideas or principles arise under this agreement.
+
+MIT rights and obligations continue to apply to materials released under the MIT License in v1.0.0 through v1.0.3. Third-party components remain subject to their respective licenses. In case of conflict, the component's own license governs that component. See THIRD-PARTY-NOTICES.txt for licenses and notices.
+
+6. Privacy and connections
+Core translation operations run locally. See PRIVACY.md for details on update checks and external links. Do not post confidential documents or personal data in public support requests.
+
+7. Output review, support and liability
+Back up important files. Check translations, tags and formatting before delivery. The software is provided as is. To the extent permitted by law, the developer makes no commitment to perfect results for every file, uninterrupted operation, fitness for a particular purpose, ongoing support or future updates. Liability for intentional misconduct or gross negligence, applicable consumer rights and other rights and liabilities that cannot lawfully be limited remain unaffected.
+
+8. Termination
+You may discontinue use at any time by uninstalling the software. If a material breach remains uncured for 30 days after written notice, the developer may terminate this license in writing. In that event, stop using the software and remove licensed copies under your control except those you may lawfully retain. You need not delete your projects, translations or other user data. Prior MIT rights and third-party licenses remain unaffected.
+
+9. Governing law and contact
+Turkish law governs this agreement, subject to mandatory protections available to you. Applicable law determines the competent courts and other authorities. If a provision is invalid, the remaining provisions continue to apply to the extent they can operate independently. Where the Turkish and English texts differ, the Turkish text prevails to the extent permitted by law.
+
+General licensing questions and permission requests: https://github.com/norelyy/cinar/issues
+Submitting a request does not itself grant permission.
+
+© 2026–2027 Süleyman Yoksulabakan. All rights reserved.
